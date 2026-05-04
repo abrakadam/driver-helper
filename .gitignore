@@ -1,0 +1,42 @@
+# build artifacts
+build/
+*.o
+*.ko
+*.sys
+*.pdb
+*.obj
+
+# iso files
+*.iso
+
+# editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# os files
+.DS_Store
+Thumbs.db
+
+# module build files
+*.mod.c
+*.mod.o
+*.order
+*.symvers
+Module.symvers
+modules.order
+
+# windows build files
+obj/
+x64/
+x86/
+Debug/
+Release/
+*.vcxproj.user
+*.suo
+*.sdf
+
+# logs
+*.log

@@ -1,0 +1,16 @@
+# sources файл для windows xp/2003 ddk
+# совместимость: windows xp - windows 11
+
+TARGETNAME=driverhelper
+TARGETTYPE=DRIVER
+
+INCLUDES=$(WDKPATH)\inc\ddk
+
+SOURCES=driverhelper_wdm.c
+
+# для x86 и x64
+TARGETPATH=obj
+
+# дополнительные опции компилятора
+MSC_WARNING_LEVEL=/W3 /WX
+C_DEFINES=$(C_DEFINES) -DNDIS_MINIPORT_DRIVER -DNDIS50_MINIPORT=1
